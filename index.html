@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dex: Your Trainer's Companion</title>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background: #f5f5f5;
+      color: #1a1a1a;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 2rem 1rem;
+    }
+    .card {
+      max-width: 480px;
+      width: 100%;
+      background: #fff;
+      border-radius: 20px;
+      padding: 2.5rem 2rem;
+      text-align: center;
+      box-shadow: 0 2px 16px rgba(0,0,0,0.09);
+    }
+    .logo {
+      width: 80px;
+      height: 80px;
+      background: #d92f2f;
+      border-radius: 20px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 32px;
+      font-weight: 900;
+      color: #fff;
+      letter-spacing: -1px;
+      margin-bottom: 1.25rem;
+    }
+    h1 { font-size: 1.5rem; font-weight: 800; margin-bottom: 0.4rem; }
+    .subtitle { font-size: 0.95rem; color: #666; margin-bottom: 2rem; }
+    .badge {
+      display: inline-block;
+      background: #d92f2f;
+      color: #fff;
+      font-size: 0.85rem;
+      font-weight: 700;
+      padding: 0.55rem 1.25rem;
+      border-radius: 50px;
+      text-decoration: none;
+      margin-bottom: 2rem;
+      letter-spacing: 0.2px;
+    }
+    .badge:hover { background: #b91c1c; }
+    .links { display: flex; flex-direction: column; gap: 0.6rem; }
+    .links a {
+      font-size: 0.9rem;
+      color: #d92f2f;
+      text-decoration: none;
+      padding: 0.5rem;
+      border-radius: 8px;
+      transition: background 0.15s;
+    }
+    .links a:hover { background: #fff1f1; }
+    .disclaimer {
+      margin-top: 2rem;
+      padding-top: 1.25rem;
+      border-top: 1px solid #e5e7eb;
+      font-size: 0.75rem;
+      color: #aaa;
+      line-height: 1.5;
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <div class="logo" aria-hidden="true">Dex</div>
+    <h1>Dex: Your Trainer's Companion</h1>
+    <p class="subtitle">The fan-made Pokémon reference app for iOS</p>
+
+    <a class="badge" href="https://apps.apple.com/app/id6760152522" target="_blank" rel="noopener">
+      Download on the App Store
+    </a>
+
+    <div class="links">
+      <a href="./privacy-policy">Privacy Policy</a>
+      <a href="mailto:support@dex-ytc.app">Support &amp; Contact</a>
+    </div>
+
+    <p class="disclaimer">
+      Fan-made project. Not affiliated with Nintendo, Game Freak, or The Pokémon Company.<br>
+      Pokémon and all related names are trademarks of their respective owners.
+    </p>
+  </div>
+</body>
+</html>
